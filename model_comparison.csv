@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2 Score
+Extra Trees,15.822,50.8686,0.8466
+Random Forest,16.4212,51.6178,0.842
+Gradient Boosting,40.4236,67.1668,0.7325
+Decision Tree,18.8245,68.4388,0.7223
+Linear Regression,78.375,106.814,0.3235
